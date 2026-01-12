@@ -1,0 +1,97 @@
+/* ============================================
+   ICON STYLES
+   ============================================ */
+
+/* Base icon styles */
+[class^="icon-"],
+[class*=" icon-"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}
+
+[class^="icon-"] svg,
+[class*=" icon-"] svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+/* Service icons (larger) */
+.service-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+}
+
+.service-icon [class^="icon-"],
+.service-icon [class*=" icon-"] {
+  width: 48px;
+  height: 48px;
+}
+
+.service-icon svg {
+  width: 48px;
+  height: 48px;
+  stroke: var(--color-accent);
+  fill: none;
+  stroke-width: 1.5;
+}
+
+/* Social icons */
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.1);
+}
+
+.social-icon [class^="icon-"],
+.social-icon [class*=" icon-"] {
+  width: 20px;
+  height: 20px;
+}
+
+/* Icons in buttons */
+.btn [class^="icon-"],
+.btn [class*=" icon-"] {
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+/* Icons in footer contact */
+.footer-contact [class^="icon-"],
+.footer-contact [class*=" icon-"] {
+  margin-right: 8px;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+/* Icons in mobile CTA bar */
+.mobile-cta-btn [class^="icon-"],
+.mobile-cta-btn [class*=" icon-"] {
+  width: 20px;
+  height: 20px;
+  margin-bottom: 4px;
+}
+
+/* Social links in footer */
+.social-links [class^="icon-"],
+.social-links [class*=" icon-"] {
+  width: 20px;
+  height: 20px;
+}

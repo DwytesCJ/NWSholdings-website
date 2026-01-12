@@ -1,0 +1,361 @@
+# NWS Holdings (Uganda) — Website Design + Build Documentation (HTML/CSS/JS + Admin Backend)
+> **Project type:** Lead generation + product catalog (200+ repeatable items)  
+> **Pricing model:** Some products show price (available pieces), others “Request Quote”  
+> **Audience:** Home owners, office clients, interior design clients, contractors/architects, property developers  
+> **Primary CTAs:** Call + WhatsApp + Request Quote + Book Consultation  
+> **Admin:** Maintained by NWS Holdings Admin (non-developer-friendly editing required)
+
+---
+
+## **1) Brand + Visual Direction (Blend of 5 High-End References)**
+- **Design DNA (blended)**
+  - **De La Espada:** Editorial photography, warmth, craftsmanship storytelling, “gallery-first” layouts
+  - **Carl Hansen & Søn:** Calm premium feel, restrained UI, timeless typography, generous whitespace
+  - **B&B Italia:** Confident modern grid, bold product/hero compositions, strong contrast sections
+  - **Vitsoe:** Minimal, content-led sections, purposeful long-form pages (“Process”, “Philosophy”)
+  - **Herman Miller:** Best-in-class product browsing UX, filters, product clarity, conversion-focused CTAs
+
+- **Core experience principles**
+  - **Product discovery is king:** category browsing + fast search + filters + strong product cards
+  - **Craft credibility:** process page + team expertise + materials/finishes explanation
+  - **Premium but approachable:** clean typography, warm neutral palette, minimal UI chrome
+  - **Conversion everywhere:** persistent inquiry CTA, WhatsApp/call always visible on mobile
+
+---
+
+## **2) Deliverables**
+- **Frontend**
+  - Responsive HTML/CSS/JS website
+  - Product catalog (200+ items) with:
+    - category pages
+    - filters + search
+    - pagination (or “Load more”)
+    - product detail pages
+  - Quote request flows (general + product-specific)
+  - Blog/Insights + Projects/Portfolio
+  - Social links, contact, map, SEO-ready structure
+
+- **Backend (Admin + API)**
+  - Admin panel for:
+    - managing products, categories, images, prices/quote flags
+    - managing projects, services, blog posts, team members, testimonials
+    - viewing inquiries/leads
+  - REST API consumed by the vanilla JS frontend
+
+---
+
+## **3) Information Architecture (Sitemap)**
+- **Top-level pages**
+  - **Home**
+  - **Products**
+    - All Products (catalog)
+    - Categories (from taxonomy below)
+  - **Services**
+    - Interior Design
+    - Woodworks (Custom Furniture)
+    - Metal Fabrication
+    - Space Fit-outs & Installation
+  - **Projects** (Portfolio / Case studies)
+  - **Process** (How we work)
+  - **Materials & Finishes**
+  - **About NWS Holdings**
+    - Team
+    - Workshop / Capability
+    - Careers
+  - **Insights** (Blog)
+  - **Contact**
+    - Request a Quote
+    - Book Consultation
+  - **Legal**
+    - Privacy Policy
+    - Terms (optional)
+
+- **Global elements**
+  - Sticky header with:
+    - Products, Services, Projects, About, Contact
+    - Search icon
+    - CTA buttons (Call, WhatsApp, Request Quote)
+  - Footer with:
+    - Address placeholders, opening hours placeholders
+    - Social links placeholders (Instagram, Facebook, TikTok, YouTube, LinkedIn)
+    - Newsletter (optional), quick links, legal
+
+---
+
+## **4) Product Taxonomy (Confirmed Draft)**
+- **Product Families (Categories)**
+  - **Wood + Metal Furniture**
+    - TV stands, sideboards, cabinets, console tables, coffee tables, shelving
+  - **Office Furniture**
+    - office desks, executive desks, workstations, meeting tables, reception desks, storage/filing
+  - **Home Furniture**
+    - dining sets, sofa sets (frames/structures), chairs, beds, wardrobes, vanities
+  - **Kitchen**
+    - cabinets, kitchen storage, kitchenware accessories
+  - **Interior Design Services** *(also a “Service” content type; listable like products if needed)*
+    - space planning, fit-outs, 3D/CAD design packages
+  - **Metal Fabrication**
+    - staircases, railings, gates, doors, frames, storage systems, custom metalworks
+
+- **Filters (Herman Miller-style clarity)**
+  - **Space:** Living room / Office / Kitchen / Bedroom / Outdoor / Commercial
+  - **Type:** desk, table, cabinet, chair, staircase, railing, etc.
+  - **Material:** wood, metal, wood+metal
+  - **Finish/Color:** black, walnut, mahogany, oak, powder coat, etc.
+  - **Availability:** Available now / Made-to-order
+  - **Price visibility:** Price shown / Quote only
+
+---
+
+## **5) Content Model (Backend Data Structures)**
+> The goal: admin can add/edit products and the frontend updates automatically.
+
+- **Product**
+  - **Required**
+    - `title` (e.g., “Modern Walnut & Steel TV Stand”)
+    - `slug` (auto-generated)
+    - `category` (one primary)
+    - `galleryImages[]` (at least 1)
+    - `shortDescription`
+    - `pricingMode` (enum): `QUOTE_ONLY | FIXED_PRICE | STARTING_FROM`
+    - `availability` (enum): `AVAILABLE_NOW | MADE_TO_ORDER`
+  - **Optional (recommended)**
+    - `priceAmount` (number; only when FIXED_PRICE/STARTING_FROM)
+    - `currency` (UGX default)
+    - `leadTime` (e.g., “2–4 weeks”)
+    - `dimensions` (L/W/H text)
+    - `materials[]` (relations)
+    - `finishes[]` (relations)
+    - `spaceTags[]` (Living room, Office, etc.)
+    - `features[]` (bullet list)
+    - `careInstructions` (text)
+    - `warranty` (text)
+    - `isFeatured` (boolean)
+    - `seoTitle`, `seoDescription`, `ogImage`
+    - `relatedProducts[]`
+
+- **Category**
+  - `name`, `slug`, `description`, `heroImage`
+
+- **Material**
+  - `name` (e.g., “Mahogany”), `description`, `image`
+
+- **Finish**
+  - `name` (e.g., “Matte Black Powder Coat”), `description`, `swatchColor` (hex), `image`
+
+- **Service**
+  - `title`, `slug`, `summary`, `pageContent`, `galleryImages[]`, `ctaText`
+
+- **Project (Case Study)**
+  - `title`, `slug`, `clientType` (home/office/commercial), `location`, `year`
+  - `challenge`, `solution`, `deliverables[]`, `galleryImages[]`, `relatedProducts[]`
+
+- **Team Member**
+  - `name`, `role` (CAD Designer, Interior Designer, Fabricator…), `bio`, `photo`, `skills[]`
+
+- **Testimonial**
+  - `name`, `company` (optional), `message`, `rating` (optional), `projectRef` (optional)
+
+- **Blog Post**
+  - `title`, `slug`, `excerpt`, `content`, `coverImage`, `author`, `publishedAt`, `tags[]`
+
+- **Inquiry (Lead)**
+  - `name`, `phone`, `email`, `preferredContactMethod` (WhatsApp/Call/Email)
+  - `inquiryType` (Quote/Consultation/General)
+  - `productRef` (optional)
+  - `message`
+  - `attachments[]` (optional)
+  - `status` (New/In progress/Closed)
+  - `createdAt`
+
+- **Site Settings (singletons)**
+  - Business name, logo, contacts, social links, address, map embed link
+  - CTA defaults, WhatsApp number, SEO defaults
+
+---
+
+## **6) Backend Recommendation (Admin-Friendly + Vanilla Frontend Compatible)**
+- **Recommended: Strapi (Node.js) + PostgreSQL**
+  - **Why**
+    - Built-in admin panel (perfect for “Admin will maintain the website”)
+    - Strong media library for 200+ product images
+    - REST API works cleanly with vanilla JS `fetch`
+    - Roles/permissions and content types are straightforward
+
+- **Hosting approach (simple + scalable)**
+  - **Backend (Strapi + Postgres):** Render / Railway / DigitalOcean
+  - **Frontend (static HTML/CSS/JS):** Netlify / Cloudflare Pages / Vercel
+  - **Media storage (recommended):** Cloudinary or S3-compatible bucket (optional but ideal)
+
+- **Security + reliability**
+  - Enable **CORS** only for your frontend domain
+  - Admin protected by strong password rules + optional 2FA (if supported by hosting)
+  - Daily DB backups (hosting-level)
+  - Spam protection on forms (hCaptcha recommended)
+
+---
+
+## **7) API Contract (REST Endpoints the Frontend Will Use)**
+> Example endpoints assuming Strapi. Adjust paths based on actual configuration.
+
+- **Products**
+  - `GET /api/products?populate=galleryImages,category,materials,finishes`
+  - `GET /api/products?filters[category][slug][$eq]=office-furniture`
+  - `GET /api/products?filters[pricingMode][$eq]=FIXED_PRICE`
+  - `GET /api/products?pagination[page]=1&pagination[pageSize]=24`
+  - `GET /api/products?filters[slug][$eq]=modern-walnut-steel-tv-stand&populate=*`
+
+- **Categories**
+  - `GET /api/categories?populate=heroImage`
+
+- **Search**
+  - Basic: `GET /api/products?filters[title][$containsi]=desk`
+  - Advanced: implement client-side combined filters + query building
+
+- **Leads**
+  - `POST /api/inquiries` (store lead + trigger notification)
+
+- **Projects/Blog/Services**
+  - `GET /api/projects?populate=*`
+  - `GET /api/blog-posts?populate=*`
+  - `GET /api/services?populate=*`
+
+---
+
+## **8) Frontend Architecture (HTML/CSS/JS, Responsive)**
+- **Approach**
+  - Static pages + dynamic rendering for:
+    - product listing
+    - category listing
+    - product detail
+    - projects and blog
+  - Use **vanilla JS modules** to fetch and render content.
+
+- **Suggested folder structure**
+  - `/src`
+    - `/assets`
+      - `/images` (placeholders)
+      - `/icons`
+    - `/css`
+      - `tokens.css` (CSS variables)
+      - `base.css`
+      - `components.css`
+      - `pages.css`
+    - `/js`
+      - `/api` (`client.js`, `products.js`, `categories.js`, `inquiries.js`)
+      - `/components` (`productCard.js`, `filters.js`, `pagination.js`, `header.js`)
+      - `/pages` (`productsPage.js`, `productDetailPage.js`)
+      - `main.js`
+    - `/pages`
+      - `index.html`
+      - `products.html`
+      - `category.html`
+      - `product.html`
+      - `services.html`
+      - `service.html`
+      - `projects.html`
+      - `project.html`
+      - `blog.html`
+      - `post.html`
+      - `about.html`
+      - `team.html`
+      - `process.html`
+      - `materials.html`
+      - `careers.html`
+      - `contact.html`
+      - `privacy.html`
+  - `/public` (optional if using a bundler)
+  - `README.md`
+
+- **Build tooling (optional but recommended)**
+  - Use **Vite** for local dev + bundling, while still outputting plain HTML/CSS/JS
+  - Benefits: faster dev server, module support, minification for production
+
+---
+
+## **9) UI System (Design Tokens + Layout Rules)**
+- **Grid**
+  - Desktop: 12-column grid, max width `1200–1320px`
+  - Tablet: 8-column
+  - Mobile: 4-column
+  - Standard gutters: `16px mobile`, `24px tablet`, `32px desktop`
+
+- **Typography (premium + readable)**
+  - Headings: modern serif or elegant sans (choose one)
+  - Body: clean sans-serif for clarity
+  - Recommended:
+    - Headings: `Playfair Display` (editorial premium)
+    - Body/UI: `Inter` (modern clarity)
+  - Font scale example:
+    - H1 44–56
+    - H2 32–40
+    - H3 24–28
+    - Body 16–18
+    - Small 12–14
+
+- **Color palette (warm premium)**
+  - Background: `#F7F4EF` (warm off-white)
+  - Text: `#171717` (charcoal)
+  - Muted text: `#5A5A5A`
+  - Accent: `#B07A3B` (wood/brass)
+  - Secondary accent: `#111827` (deep slate)
+  - Borders: `rgba(0,0,0,0.10)`
+
+- **Spacing scale**
+  - 4, 8, 12, 16, 24, 32, 48, 64, 96
+
+- **Motion**
+  - Minimal (Carl Hansen/Vitsoe style)
+  - Hover transitions: 120–180ms, subtle translate/opacity only
+
+---
+
+## **10) Key Components (Reusable)**
+- **Header**
+  - Desktop: logo left, nav center, CTAs right
+  - Mobile: hamburger + sticky bottom CTA bar (WhatsApp, Call, Quote)
+
+- **Mega menu (Products)**
+  - Column layout by category
+  - Quick links + featured products
+
+- **Product card (Herman Miller clarity)**
+  - Image (primary)
+  - Title
+  - Category/space tag
+  - Price area:
+    - If `FIXED_PRICE`: “UGX X,XXX,XXX”
+    - If `STARTING_FROM`: “From UGX X,XXX,XXX”
+    - If `QUOTE_ONLY`: “Request Quote”
+  - Availability label:
+    - “Available now” / “Made to order”
+  - CTA: “View details”
+
+- **Filters panel**
+  - Desktop: left sidebar sticky
+  - Mobile: slide-in drawer with Apply/Reset
+
+- **Product detail gallery**
+  - Large hero image + thumbnails
+  - Zoom (optional)
+  - Specs panel: dimensions, materials, lead time, warranty/care
+
+- **Quote form**
+  - General quote + product-specific quote
+  - File upload (inspiration images / plans)
+  - Preferred contact method: WhatsApp/Call/Email
+
+- **Case study blocks (De La Espada editorial)**
+  - Big imagery, short narrative, deliverables list, CTA
+
+- **Trust blocks**
+  - Testimonials
+  - “Our team” mini-grid
+  - “Why NWS” bullet highlights
+
+---
+
+## **11) Page-by-Page Specifications (with Placeholders)**
+### **Home**
+- **Hero**
+  - Headline

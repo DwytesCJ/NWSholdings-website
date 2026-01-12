@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View our portfolio of completed furniture and interior design projects in Uganda. From offices to homes and commercial spaces.">
+  <title>Our Projects | NWS Holdings Uganda</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="/" class="header-logo">NWS Holdings</a>
+      
+      <nav class="header-nav">
+        <a href="/" class="header-nav-link">Home</a>
+        <a href="/products.html" class="header-nav-link">Products</a>
+        <a href="/services.html" class="header-nav-link">Services</a>
+        <a href="/projects.html" class="header-nav-link active">Projects</a>
+        <a href="/about.html" class="header-nav-link">About</a>
+        <a href="/contact.html" class="header-nav-link">Contact</a>
+      </nav>
+      
+      <div class="header-actions">
+        <a href="tel:+256700000000" class="btn btn-outline btn-sm hidden md:block">
+          <span class="icon-phone"></span> Call Us
+        </a>
+        <a href="/contact.html" class="btn btn-primary btn-sm hidden md:block">
+          Request Quote
+        </a>
+        <button class="header-menu-btn" id="menuBtn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <span class="header-logo">NWS Holdings</span>
+      <button class="mobile-menu-close" id="closeMenuBtn">&times;</button>
+    </div>
+    <nav class="mobile-menu-nav">
+      <a href="/" class="mobile-menu-link">Home</a>
+      <a href="/products.html" class="mobile-menu-link">Products</a>
+      <a href="/services.html" class="mobile-menu-link">Services</a>
+      <a href="/projects.html" class="mobile-menu-link">Projects</a>
+      <a href="/about.html" class="mobile-menu-link">About</a>
+      <a href="/contact.html" class="mobile-menu-link">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header scroll-animate">
+    <div class="container">
+      <h1 class="page-title">Our Projects</h1>
+      <p class="page-subtitle">Transforming spaces across Uganda</p>
+    </div>
+  </section>
+
+  <!-- Filter Section -->
+  <section class="section" style="padding-top: var(--space-8); padding-bottom: var(--space-8); background-color: var(--color-bg-secondary);">
+    <div class="container">
+      <div class="flex justify-center gap-4 scroll-animate" style="flex-wrap: wrap;">
+        <button class="btn btn-outline filter-btn active" data-filter="all">All Projects</button>
+        <button class="btn btn-outline filter-btn" data-filter="commercial">Commercial</button>
+        <button class="btn btn-outline filter-btn" data-filter="residential">Residential</button>
+        <button class="btn btn-outline filter-btn" data-filter="office">Office</button>
+        <button class="btn btn-outline filter-btn" data-filter="hospitality">Hospitality</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-animate" id="projectsGrid">
+        <!-- Projects will be loaded here by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section" style="background-color: var(--color-bg-secondary);">
+    <div class="container">
+      <div class="text-center scroll-animate scale-in" style="max-width: 800px; margin: 0 auto; padding: var(--space-16); background-color: var(--color-accent-secondary); border-radius: var(--radius-xl); color: white;">
+        <h2 style="color: white; font-size: var(--font-size-4xl); margin-bottom: var(--space-4);">Start Your Project Today</h2>
+        <p style="font-size: var(--font-size-lg); margin-bottom: var(--space-8); color: rgba(255,255,255,0.9);">
+          Let's create something exceptional together. Contact us for a free consultation.
+        </p>
+        <div class="flex justify-center gap-4" style="flex-wrap: wrap;">
+          <a href="/contact.html" class="btn btn-primary btn-lg">Get Started</a>
+          <a href="/services.html" class="btn btn-outline btn-lg" style="border-color: white; color: white;">Our Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-section-title">NWS Holdings</h3>
+          <p style="color: rgba(255,255,255,0.7); margin-bottom: var(--space-4);">
+            Uganda's premier provider of custom furniture, interior design, and complete space solutions.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="footer-link social-icon"><span class="icon-facebook"></span></a>
+            <a href="#" class="footer-link social-icon"><span class="icon-instagram"></span></a>
+            <a href="#" class="footer-link social-icon"><span class="icon-pinterest"></span></a>
+            <a href="#" class="footer-link social-icon"><span class="icon-youtube"></span></a>
+            <a href="#" class="footer-link social-icon"><span class="icon-linkedin"></span></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer-section-title">Quick Links</h4>
+          <div class="footer-links">
+            <a href="/products.html" class="footer-link">Products</a>
+            <a href="/services.html" class="footer-link">Services</a>
+            <a href="/projects.html" class="footer-link">Projects</a>
+            <a href="/about.html" class="footer-link">About Us</a>
+            <a href="/contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer-section-title">Products</h4>
+          <div class="footer-links">
+            <a href="/products.html?category=office" class="footer-link">Office Furniture</a>
+            <a href="/products.html?category=home" class="footer-link">Home Furniture</a>
+            <a href="/products.html?category=kitchen" class="footer-link">Kitchen</a>
+            <a href="/products.html?category=metal" class="footer-link">Metal Works</a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer-section-title">Contact</h4>
+          <div class="footer-links">
+            <a href="tel:+256700000000" class="footer-link"><span class="icon-phone"></span> +256 700 000 000</a>
+            <a href="mailto:info@nwsholdings.ug" class="footer-link"><span class="icon-email"></span> info@nwsholdings.ug</a>
+            <a href="#" class="footer-link"><span class="icon-location"></span> Kampala, Uganda</a>
+            <p style="color: rgba(255,255,255,0.7); margin-top: var(--space-4); font-size: var(--font-size-sm);">
+              Mon - Fri: 8:00 AM - 6:00 PM<br>
+              Sat: 9:00 AM - 4:00 PM
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 NWS Holdings Uganda. All rights reserved. | <a href="/privacy.html" class="footer-link">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky CTA Bar (Mobile) -->
+  <div class="sticky-cta-bar">
+    <a href="tel:+256700000000" class="btn btn-secondary"><span class="icon-phone"></span> Call</a>
+    <a href="https://wa.me/256700000000" class="btn btn-primary"><span class="icon-whatsapp"></span> WhatsApp</a>
+    <a href="/contact.html" class="btn btn-outline"><span class="icon-quote"></span> Quote</a>
+  </div>
+
+  <script type="module" src="/src/pages/projects.js"></script>
+</body>
+</html>
