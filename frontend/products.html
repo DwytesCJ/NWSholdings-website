@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products - NWS Holdings Uganda</title>
   <meta name="description" content="Browse our extensive collection of premium furniture and custom interior solutions.">
+  <link rel="icon" type="image/png" href="./favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -12,29 +13,26 @@
 <body>
   <!-- Header -->
   <header class="header">
-    <div class="container">
-      <div class="header-content">
-        <a href="/" class="logo">
-          <span class="logo-text">NWS Holdings</span>
+    <div class="container header-container">
+      <a href="./" class="header-logo">NWS Holdings</a>
+      
+      <nav class="header-nav">
+        <a href="./" class="header-nav-link">Home</a>
+        <a href="./products.html" class="header-nav-link active">Products</a>
+        <a href="./services.html" class="header-nav-link">Services</a>
+        <a href="./projects.html" class="header-nav-link">Projects</a>
+        <a href="./about.html" class="header-nav-link">About</a>
+        <a href="./contact.html" class="header-nav-link">Contact</a>
+      </nav>
+      
+      <div class="header-actions">
+        <a href="tel:+256700000000" class="btn btn-outline btn-sm hidden md:block">
+          <span class="icon-phone"></span> Call Us
         </a>
-        
-        <nav class="nav">
-          <a href="/" class="nav-link">Home</a>
-          <a href="/products.html" class="nav-link active">Products</a>
-          <a href="/services.html" class="nav-link">Services</a>
-          <a href="/projects.html" class="nav-link">Projects</a>
-          <a href="/about.html" class="nav-link">About</a>
-          <a href="/contact.html" class="nav-link">Contact</a>
-        </nav>
-
-        <div class="header-actions">
-          <a href="tel:+256700000000" class="btn btn-outline">
-            <span class="icon-phone"></span> Call Us
-          </a>
-          <a href="/contact.html" class="btn btn-primary">Request Quote</a>
-        </div>
-
-        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <a href="./contact.html" class="btn btn-primary btn-sm hidden md:block">
+          Request Quote
+        </a>
+        <button class="header-menu-btn" id="menuBtn">
           <span></span>
           <span></span>
           <span></span>
@@ -46,21 +44,17 @@
   <!-- Mobile Menu -->
   <div class="mobile-menu" id="mobileMenu">
     <div class="mobile-menu-header">
-      <span class="logo-text">NWS Holdings</span>
-      <button class="close-btn" id="closeMenuBtn" aria-label="Close menu">×</button>
+      <span class="header-logo">NWS Holdings</span>
+      <button class="mobile-menu-close" id="closeMenuBtn">&times;</button>
     </div>
     <nav class="mobile-menu-nav">
-      <a href="/" class="mobile-menu-link">Home</a>
-      <a href="/products.html" class="mobile-menu-link active">Products</a>
-      <a href="/services.html" class="mobile-menu-link">Services</a>
-      <a href="/projects.html" class="mobile-menu-link">Projects</a>
-      <a href="/about.html" class="mobile-menu-link">About</a>
-      <a href="/contact.html" class="mobile-menu-link">Contact</a>
+      <a href="./" class="mobile-menu-link">Home</a>
+      <a href="./products.html" class="mobile-menu-link active">Products</a>
+      <a href="./services.html" class="mobile-menu-link">Services</a>
+      <a href="./projects.html" class="mobile-menu-link">Projects</a>
+      <a href="./about.html" class="mobile-menu-link">About</a>
+      <a href="./contact.html" class="mobile-menu-link">Contact</a>
     </nav>
-    <div class="mobile-menu-actions">
-      <a href="tel:+256700000000" class="btn btn-outline" style="width: 100%;"><span class="icon-phone"></span> Call Us</a>
-      <a href="/contact.html" class="btn btn-primary" style="width: 100%;">Request Quote</a>
-    </div>
   </div>
 
   <!-- Page Header -->
@@ -186,7 +180,7 @@
         <h2 class="cta-title">Can't Find What You're Looking For?</h2>
         <p class="cta-text">We specialize in custom furniture and interior solutions. Let us bring your vision to life.</p>
         <div class="cta-actions">
-          <a href="/contact.html" class="btn btn-primary">Request Custom Quote</a>
+          <a href="./contact.html" class="btn btn-primary">Request Custom Quote</a>
           <a href="tel:+256700000000" class="btn btn-outline-light">
             <span class="icon-phone"></span> Call Now
           </a>
@@ -201,85 +195,69 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-col">
-          <h3 class="footer-title">NWS Holdings</h3>
-          <p class="footer-text">Uganda's premier provider of custom furniture, interior design, and complete space solutions.</p>
-          <div class="social-links">
-            <a href="#" aria-label="LinkedIn"><span class="icon-linkedin"></span></a>
-            <a href="#" aria-label="Instagram"><span class="icon-instagram"></span></a>
-            <a href="#" aria-label="Facebook"><span class="icon-facebook"></span></a>
-            <a href="#" aria-label="YouTube"><span class="icon-youtube"></span></a>
-            <a href="#" aria-label="Pinterest"><span class="icon-pinterest"></span></a>
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-section-title">NWS Holdings</h3>
+          <p style="color: rgba(255,255,255,0.7); margin-bottom: var(--space-4);">
+            Uganda's premier provider of custom furniture, interior design, and complete space solutions.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="footer-link social-icon"><span class="icon-facebook"></span></a>
+            <a href="#" class="footer-link social-icon"><span class="icon-instagram"></span></a>
+            <a href="#" class="footer-link social-icon"><span class="icon-pinterest"></span></a>
+            <a href="#" class="footer-link social-icon"><span class="icon-youtube"></span></a>
+            <a href="#" class="footer-link social-icon"><span class="icon-linkedin"></span></a>
           </div>
         </div>
-
-        <div class="footer-col">
-          <h4 class="footer-heading">Quick Links</h4>
-          <ul class="footer-links">
-            <li><a href="/products.html">Products</a></li>
-            <li><a href="/services.html">Services</a></li>
-            <li><a href="/projects.html">Projects</a></li>
-            <li><a href="/about.html">About Us</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-          </ul>
+        
+        <div>
+          <h4 class="footer-section-title">Quick Links</h4>
+          <div class="footer-links">
+            <a href="./products.html" class="footer-link">Products</a>
+            <a href="./services.html" class="footer-link">Services</a>
+            <a href="./projects.html" class="footer-link">Projects</a>
+            <a href="./about.html" class="footer-link">About Us</a>
+            <a href="./contact.html" class="footer-link">Contact</a>
+          </div>
         </div>
-
-        <div class="footer-col">
-          <h4 class="footer-heading">Products</h4>
-          <ul class="footer-links">
-            <li><a href="/products.html?category=office">Office Furniture</a></li>
-            <li><a href="/products.html?category=home">Home Furniture</a></li>
-            <li><a href="/products.html?category=kitchen">Kitchen</a></li>
-            <li><a href="/products.html?category=metal">Metal Works</a></li>
-          </ul>
+        
+        <div>
+          <h4 class="footer-section-title">Products</h4>
+          <div class="footer-links">
+            <a href="./products.html?category=office" class="footer-link">Office Furniture</a>
+            <a href="./products.html?category=home" class="footer-link">Home Furniture</a>
+            <a href="./products.html?category=kitchen" class="footer-link">Kitchen</a>
+            <a href="./products.html?category=metal" class="footer-link">Metal Works</a>
+          </div>
         </div>
-
-        <div class="footer-col">
-          <h4 class="footer-heading">Contact</h4>
-          <ul class="footer-contact">
-            <li>
-              <span class="icon-phone"></span>
-              <a href="tel:+256700000000">+256 700 000 000</a>
-            </li>
-            <li>
-              <span class="icon-email"></span>
-              <a href="mailto:info@nwsholdings.ug">info@nwsholdings.ug</a>
-            </li>
-            <li>
-              <span class="icon-location"></span>
-              <span>Kampala, Uganda</span>
-            </li>
-            <li class="footer-hours">
+        
+        <div>
+          <h4 class="footer-section-title">Contact</h4>
+          <div class="footer-links">
+            <a href="tel:+256700000000" class="footer-link"><span class="icon-phone"></span> +256 700 000 000</a>
+            <a href="mailto:info@nwsholdings.ug" class="footer-link"><span class="icon-email"></span> info@nwsholdings.ug</a>
+            <a href="#" class="footer-link"><span class="icon-location"></span> Kampala, Uganda</a>
+            <p style="color: rgba(255,255,255,0.7); margin-top: var(--space-4); font-size: var(--font-size-sm);">
               Mon - Fri: 8:00 AM - 6:00 PM<br>
               Sat: 9:00 AM - 4:00 PM
-            </li>
-          </ul>
+            </p>
+          </div>
         </div>
       </div>
-
+      
       <div class="footer-bottom">
-        <p>&copy; 2024 NWS Holdings Uganda. All rights reserved. | <a href="#">Privacy Policy</a></p>
+        <p>&copy; 2024 NWS Holdings Uganda. All rights reserved. | <a href="./privacy.html" class="footer-link">Privacy Policy</a></p>
       </div>
     </div>
   </footer>
 
-  <!-- Mobile CTA Bar -->
-  <div class="mobile-cta-bar">
-    <a href="https://wa.me/256700000000" class="mobile-cta-btn">
-      <span class="icon-whatsapp"></span>
-      <span>WhatsApp</span>
-    </a>
-    <a href="tel:+256700000000" class="mobile-cta-btn">
-      <span class="icon-phone"></span>
-      <span>Call</span>
-    </a>
-    <a href="/contact.html" class="mobile-cta-btn">
-      <span class="icon-quote"></span>
-      <span>Quote</span>
-    </a>
+  <!-- Sticky CTA Bar (Mobile) -->
+  <div class="sticky-cta-bar">
+    <a href="tel:+256700000000" class="btn btn-secondary"><span class="icon-phone"></span> Call</a>
+    <a href="https://wa.me/256700000000" class="btn btn-primary"><span class="icon-whatsapp"></span> WhatsApp</a>
+    <a href="./contact.html" class="btn btn-outline"><span class="icon-quote"></span> Quote</a>
   </div>
 
-  <script type="module" src="/src/pages/products.js"></script>
+  <script type="module" src="./src/pages/products.js"></script>
 </body>
 </html>

@@ -6,6 +6,9 @@ import '../css/animations.css';
 import { injectIcons } from '../icons.js';
 import { initScrollAnimations, initSmoothScroll } from '../utils/animations.js';
 
+// Get base URL for assets
+const BASE_URL = import.meta.env.BASE_URL || '/';
+
 // Mock projects data
 const projects = [
   {
@@ -13,7 +16,7 @@ const projects = [
     title: 'Modern Office Fit-out - Kampala',
     category: 'office',
     type: 'commercial',
-    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-01.jpg`,
     description: 'Complete office renovation with custom furniture and modern design.',
     client: 'Tech Startup',
     year: '2024'
@@ -23,7 +26,7 @@ const projects = [
     title: 'Luxury Home Interior - Kololo',
     category: 'residential',
     type: 'residential',
-    image: 'https://images.unsplash.com/photo-1600210492493-0946911123ea?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-02.jpg`,
     description: 'Full home furnishing with custom pieces and elegant design.',
     client: 'Private Residence',
     year: '2024'
@@ -33,7 +36,7 @@ const projects = [
     title: 'Restaurant Design - Nakasero',
     category: 'hospitality',
     type: 'commercial',
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-03.jpg`,
     description: 'Custom furniture and complete fit-out for upscale restaurant.',
     client: 'Fine Dining Restaurant',
     year: '2023'
@@ -43,7 +46,7 @@ const projects = [
     title: 'Corporate Office - Nakawa',
     category: 'office',
     type: 'commercial',
-    image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-04.jpg`,
     description: 'Modern office space with ergonomic furniture and smart storage.',
     client: 'Financial Services',
     year: '2023'
@@ -53,7 +56,7 @@ const projects = [
     title: 'Residential Villa - Entebbe',
     category: 'residential',
     type: 'residential',
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-05.jpg`,
     description: 'Luxury villa with custom woodwork and premium finishes.',
     client: 'Private Villa',
     year: '2023'
@@ -63,7 +66,7 @@ const projects = [
     title: 'Hotel Lobby Renovation',
     category: 'hospitality',
     type: 'commercial',
-    image: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-06.jpg`,
     description: 'Complete lobby transformation with custom reception desk and seating.',
     client: 'Boutique Hotel',
     year: '2023'
@@ -73,7 +76,7 @@ const projects = [
     title: 'Executive Office Suite',
     category: 'office',
     type: 'commercial',
-    image: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-07.jpg`,
     description: 'Premium executive office with custom desk and built-in storage.',
     client: 'CEO Office',
     year: '2024'
@@ -83,7 +86,7 @@ const projects = [
     title: 'Modern Apartment - Bugolobi',
     category: 'residential',
     type: 'residential',
-    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-08.jpg`,
     description: 'Contemporary apartment with space-saving furniture solutions.',
     client: 'Urban Apartment',
     year: '2024'
@@ -93,7 +96,7 @@ const projects = [
     title: 'Café Interior Design',
     category: 'hospitality',
     type: 'commercial',
-    image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80',
+    image: `${BASE_URL}assets/images/projects/project-09.jpg`,
     description: 'Cozy café with custom tables, chairs, and counter design.',
     client: 'Coffee Shop',
     year: '2023'

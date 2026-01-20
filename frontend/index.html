@@ -3,30 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NWS Holdings - Premium furniture and interior design solutions in Uganda. Custom woodworks, metal fabrication, and complete space fit-outs.">
-  <title>NWS Holdings | Premium Furniture & Interior Design Uganda</title>
-  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="description" content="NWS Holdings Uganda - Premium custom furniture, interior design, and complete space solutions. Transform your space with our expert craftsmanship.">
+  <title>NWS Holdings Uganda | Custom Furniture & Interior Design</title>
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 </head>
 <body>
   <!-- Header -->
   <header class="header">
     <div class="container header-container">
-      <a href="/" class="header-logo">NWS Holdings</a>
+      <a href="./" class="header-logo">NWS Holdings</a>
       
       <nav class="header-nav">
-        <a href="/" class="header-nav-link active">Home</a>
-        <a href="/products.html" class="header-nav-link">Products</a>
-        <a href="/services.html" class="header-nav-link">Services</a>
-        <a href="/projects.html" class="header-nav-link">Projects</a>
-        <a href="/about.html" class="header-nav-link">About</a>
-        <a href="/contact.html" class="header-nav-link">Contact</a>
+        <a href="./" class="header-nav-link active">Home</a>
+        <a href="./products.html" class="header-nav-link">Products</a>
+        <a href="./services.html" class="header-nav-link">Services</a>
+        <a href="./projects.html" class="header-nav-link">Projects</a>
+        <a href="./about.html" class="header-nav-link">About</a>
+        <a href="./contact.html" class="header-nav-link">Contact</a>
       </nav>
       
       <div class="header-actions">
         <a href="tel:+256700000000" class="btn btn-outline btn-sm hidden md:block">
           <span class="icon-phone"></span> Call Us
         </a>
-        <a href="/contact.html" class="btn btn-primary btn-sm hidden md:block">
+        <a href="./contact.html" class="btn btn-primary btn-sm hidden md:block">
           Request Quote
         </a>
         <button class="header-menu-btn" id="menuBtn">
@@ -45,181 +48,254 @@
       <button class="mobile-menu-close" id="closeMenuBtn">&times;</button>
     </div>
     <nav class="mobile-menu-nav">
-      <a href="/" class="mobile-menu-link">Home</a>
-      <a href="/products.html" class="mobile-menu-link">Products</a>
-      <a href="/services.html" class="mobile-menu-link">Services</a>
-      <a href="/projects.html" class="mobile-menu-link">Projects</a>
-      <a href="/about.html" class="mobile-menu-link">About</a>
-      <a href="/contact.html" class="mobile-menu-link">Contact</a>
+      <a href="./" class="mobile-menu-link active">Home</a>
+      <a href="./products.html" class="mobile-menu-link">Products</a>
+      <a href="./services.html" class="mobile-menu-link">Services</a>
+      <a href="./projects.html" class="mobile-menu-link">Projects</a>
+      <a href="./about.html" class="mobile-menu-link">About</a>
+      <a href="./contact.html" class="mobile-menu-link">Contact</a>
     </nav>
   </div>
 
-  <!-- Hero Section with Video Background -->
+  <!-- Hero Section -->
   <section class="hero">
-    <!-- Video Background -->
-    <video class="hero-video" autoplay muted loop playsinline poster="/assets/images/hero/hero-main.jpg">
-      <source src="/assets/videos/Hero-background.mp4" type="video/mp4">
-    </video>
-    <div class="hero-overlay"></div>
-    
-    <div class="container">
-      <div class="hero-content fade-in">
-        <h1 class="hero-title">Crafting Exceptional Spaces with Premium Furniture</h1>
-        <p class="hero-text">
-          From custom woodworks to complete interior solutions, we bring your vision to life with unmatched craftsmanship and attention to detail.
-        </p>
-        <div class="hero-actions">
-          <a href="/products.html" class="btn btn-primary btn-lg">Explore Products</a>
-          <a href="/contact.html" class="btn btn-outline btn-lg">Book Consultation</a>
-        </div>
+    <div class="hero-background">
+      <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+        <source src="./assets/videos/Hero-background.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <h1 class="hero-title scroll-animate fade-in">Crafting Exceptional Spaces</h1>
+      <p class="hero-subtitle scroll-animate fade-in" style="animation-delay: 0.2s;">
+        Uganda's premier provider of custom furniture, interior design, and complete space solutions
+      </p>
+      <div class="hero-actions scroll-animate fade-in" style="animation-delay: 0.4s;">
+        <a href="./products.html" class="btn btn-primary btn-lg">Explore Products</a>
+        <a href="./contact.html" class="btn btn-outline-light btn-lg">Get a Quote</a>
       </div>
     </div>
   </section>
 
-  <!-- Featured Products Section with Carousel -->
-  <section class="section scroll-animate">
+  <!-- Services Overview -->
+  <section class="section">
     <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Featured Products</h2>
-        <p class="section-subtitle">Discover our curated selection of premium furniture pieces</p>
-      </div>
-      
-      <div class="featured-products-carousel" id="featuredProducts">
-        <!-- Products will be loaded here by JavaScript and converted to carousel -->
-      </div>
-      
-      <div class="text-center mt-12">
-        <a href="/products.html" class="btn btn-primary btn-lg">View All Products</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section class="section scroll-animate" style="background-color: var(--color-bg-secondary);">
-    <div class="container">
-      <div class="section-header">
+      <div class="section-header scroll-animate">
         <h2 class="section-title">Our Services</h2>
         <p class="section-subtitle">Comprehensive solutions for all your interior needs</p>
       </div>
       
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 stagger-animate">
-        <div class="card">
+        <div class="card hover-lift">
           <div class="card-content text-center">
-            <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-palette"></span></div>
+            <div class="service-icon"><span class="icon-palette"></span></div>
             <h3 class="card-title">Interior Design</h3>
-            <p class="card-text">Professional space planning and design consultation for residential and commercial projects.</p>
-            <a href="/services.html#interior-design" class="btn btn-outline">Learn More</a>
+            <p class="card-text">Complete interior design solutions from concept to completion</p>
+            <a href="./services.html#interior" class="btn btn-outline btn-sm">Learn More</a>
           </div>
         </div>
         
-        <div class="card">
+        <div class="card hover-lift">
           <div class="card-content text-center">
-            <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-hammer"></span></div>
+            <div class="service-icon"><span class="icon-hammer"></span></div>
             <h3 class="card-title">Custom Woodworks</h3>
-            <p class="card-text">Bespoke furniture crafted from premium materials to match your exact specifications.</p>
-            <a href="/services.html#woodworks" class="btn btn-outline">Learn More</a>
+            <p class="card-text">Bespoke furniture crafted with precision and care</p>
+            <a href="./services.html#woodworks" class="btn btn-outline btn-sm">Learn More</a>
           </div>
         </div>
         
-        <div class="card">
+        <div class="card hover-lift">
           <div class="card-content text-center">
-            <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-wrench"></span></div>
+            <div class="service-icon"><span class="icon-wrench"></span></div>
             <h3 class="card-title">Metal Fabrication</h3>
-            <p class="card-text">Expert metalwork including staircases, railings, gates, and custom metal furniture.</p>
-            <a href="/services.html#metal-fabrication" class="btn btn-outline">Learn More</a>
+            <p class="card-text">Custom metal works for furniture and structures</p>
+            <a href="./services.html#metal" class="btn btn-outline btn-sm">Learn More</a>
+          </div>
+        </div>
+        
+        <div class="card hover-lift">
+          <div class="card-content text-center">
+            <div class="service-icon"><span class="icon-briefcase"></span></div>
+            <h3 class="card-title">Space Fit-outs</h3>
+            <p class="card-text">Complete office and commercial space transformations</p>
+            <a href="./services.html#fitout" class="btn btn-outline btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section" style="background-color: var(--color-bg-secondary);">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2 class="section-title">Featured Products</h2>
+        <p class="section-subtitle">Discover our most popular furniture pieces</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 stagger-animate" id="featuredProducts">
+        <!-- Products will be loaded by JavaScript -->
+      </div>
+      
+      <div class="text-center" style="margin-top: var(--space-12);">
+        <a href="./products.html" class="btn btn-primary btn-lg">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="scroll-animate slide-in-left">
+          <h2 style="font-size: var(--font-size-3xl); margin-bottom: var(--space-6);">Why Choose NWS Holdings?</h2>
+          <p class="text-secondary" style="margin-bottom: var(--space-6); line-height: 1.8;">
+            With years of experience in the furniture and interior design industry, we've built a reputation for excellence, quality, and customer satisfaction.
+          </p>
+          
+          <div class="space-y-4">
+            <div class="flex gap-4">
+              <div class="service-icon" style="flex-shrink: 0;"><span class="icon-shield"></span></div>
+              <div>
+                <h4 style="font-size: var(--font-size-lg); margin-bottom: var(--space-2);">Quality Craftsmanship</h4>
+                <p class="text-secondary">Every piece is crafted with attention to detail and premium materials</p>
+              </div>
+            </div>
+            
+            <div class="flex gap-4">
+              <div class="service-icon" style="flex-shrink: 0;"><span class="icon-clock"></span></div>
+              <div>
+                <h4 style="font-size: var(--font-size-lg); margin-bottom: var(--space-2);">Timely Delivery</h4>
+                <p class="text-secondary">We respect your time and deliver projects on schedule</p>
+              </div>
+            </div>
+            
+            <div class="flex gap-4">
+              <div class="service-icon" style="flex-shrink: 0;"><span class="icon-users"></span></div>
+              <div>
+                <h4 style="font-size: var(--font-size-lg); margin-bottom: var(--space-2);">Expert Team</h4>
+                <p class="text-secondary">Skilled designers and craftsmen dedicated to your vision</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="scroll-animate slide-in-right">
+          <img src="./assets/images/about/workshop-01.jpg" alt="NWS Holdings Workshop" style="width: 100%; height: 500px; object-fit: cover; border-radius: var(--radius-lg);" class="hover-scale">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Projects -->
+  <section class="section" style="background-color: var(--color-bg-secondary);">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2 class="section-title">Recent Projects</h2>
+        <p class="section-subtitle">See our latest work and transformations</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-animate" id="recentProjects">
+        <!-- Projects will be loaded by JavaScript -->
+      </div>
+      
+      <div class="text-center" style="margin-top: var(--space-12);">
+        <a href="./projects.html" class="btn btn-primary btn-lg">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header scroll-animate">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Trusted by businesses and homeowners across Uganda</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 stagger-animate">
+        <div class="card">
+          <div class="card-content">
+            <div class="flex gap-1" style="margin-bottom: var(--space-4); color: var(--color-accent);">
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+            </div>
+            <p class="card-text" style="font-style: italic; margin-bottom: var(--space-4);">
+              "NWS Holdings transformed our office space beyond our expectations. The quality of work and attention to detail is exceptional."
+            </p>
+            <div class="flex items-center gap-3">
+              <div style="width: 48px; height: 48px; background-color: var(--color-accent); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">JK</div>
+              <div>
+                <p style="font-weight: 600;">John Kamau</p>
+                <p class="text-secondary" style="font-size: var(--font-size-sm);">CEO, Tech Solutions Ltd</p>
+              </div>
+            </div>
           </div>
         </div>
         
         <div class="card">
-          <div class="card-content text-center">
-            <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-building"></span></div>
-            <h3 class="card-title">Space Fit-outs</h3>
-            <p class="card-text">Complete installation and fit-out services for offices, homes, and commercial spaces.</p>
-            <a href="/services.html#fit-outs" class="btn btn-outline">Learn More</a>
+          <div class="card-content">
+            <div class="flex gap-1" style="margin-bottom: var(--space-4); color: var(--color-accent);">
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+            </div>
+            <p class="card-text" style="font-style: italic; margin-bottom: var(--space-4);">
+              "The custom furniture they made for our home is absolutely beautiful. Professional team and excellent communication throughout."
+            </p>
+            <div class="flex items-center gap-3">
+              <div style="width: 48px; height: 48px; background-color: var(--color-accent); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">SN</div>
+              <div>
+                <p style="font-weight: 600;">Sarah Nakamya</p>
+                <p class="text-secondary" style="font-size: var(--font-size-sm);">Homeowner, Kololo</p>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Recent Projects Section -->
-  <section class="section scroll-animate">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Recent Projects</h2>
-        <p class="section-subtitle">See how we've transformed spaces for our clients</p>
-      </div>
-      
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 stagger-animate" id="recentProjects">
-        <!-- Projects will be loaded here by JavaScript -->
-      </div>
-      
-      <div class="text-center mt-12">
-        <a href="/projects.html" class="btn btn-primary btn-lg">View All Projects</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why Choose Us Section -->
-  <section class="section scroll-animate" style="background-color: var(--color-bg-secondary);">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Why Choose NWS Holdings</h2>
-        <p class="section-subtitle">Excellence in every detail</p>
-      </div>
-      
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-animate">
-        <div class="text-center">
-          <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-shield"></span></div>
-          <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-3);">Premium Quality</h3>
-          <p class="text-secondary">We use only the finest materials and employ skilled craftsmen to ensure exceptional quality.</p>
-        </div>
         
-        <div class="text-center">
-          <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-target"></span></div>
-          <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-3);">Custom Solutions</h3>
-          <p class="text-secondary">Every project is tailored to your specific needs, style preferences, and budget.</p>
-        </div>
-        
-        <div class="text-center">
-          <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-target"></span></div>
-          <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-3);">Timely Delivery</h3>
-          <p class="text-secondary">We respect your time and ensure projects are completed within agreed timelines.</p>
-        </div>
-        
-        <div class="text-center">
-          <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-briefcase"></span></div>
-          <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-3);">Professional Team</h3>
-          <p class="text-secondary">Our experienced designers and craftsmen bring years of expertise to every project.</p>
-        </div>
-        
-        <div class="text-center">
-          <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-shield"></span></div>
-          <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-3);">Quality Guarantee</h3>
-          <p class="text-secondary">We stand behind our work with comprehensive warranties and after-sales support.</p>
-        </div>
-        
-        <div class="text-center">
-          <div class="service-icon" style="margin-bottom: var(--space-4);"><span class="icon-handshake"></span></div>
-          <h3 style="font-size: var(--font-size-xl); margin-bottom: var(--space-3);">Client Focused</h3>
-          <p class="text-secondary">Your satisfaction is our priority. We work closely with you throughout the process.</p>
+        <div class="card">
+          <div class="card-content">
+            <div class="flex gap-1" style="margin-bottom: var(--space-4); color: var(--color-accent);">
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+              <span class="icon-star"></span>
+            </div>
+            <p class="card-text" style="font-style: italic; margin-bottom: var(--space-4);">
+              "We've worked with NWS on multiple hotel projects. Their reliability and quality make them our go-to partner for all interior work."
+            </p>
+            <div class="flex items-center gap-3">
+              <div style="width: 48px; height: 48px; background-color: var(--color-accent); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">DM</div>
+              <div>
+                <p style="font-weight: 600;">David Mugisha</p>
+                <p class="text-secondary" style="font-size: var(--font-size-sm);">Director, Hospitality Group</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- CTA Section -->
-  <section class="section">
+  <section class="section" style="background-color: var(--color-accent-secondary); color: white;">
     <div class="container">
-      <div class="text-center" style="max-width: 800px; margin: 0 auto; padding: var(--space-16); background-color: var(--color-accent-secondary); border-radius: var(--radius-xl); color: white;">
+      <div class="text-center scroll-animate scale-in" style="max-width: 800px; margin: 0 auto;">
         <h2 style="color: white; font-size: var(--font-size-4xl); margin-bottom: var(--space-4);">Ready to Transform Your Space?</h2>
         <p style="font-size: var(--font-size-lg); margin-bottom: var(--space-8); color: rgba(255,255,255,0.9);">
-          Get in touch with us today for a free consultation and quote.
+          Let's discuss your project and bring your vision to life. Contact us for a free consultation.
         </p>
         <div class="flex justify-center gap-4" style="flex-wrap: wrap;">
-          <a href="/contact.html" class="btn btn-primary btn-lg">Request a Quote</a>
-          <a href="tel:+256700000000" class="btn btn-outline btn-lg" style="border-color: white; color: white;"><span class="icon-phone"></span> Call Now</a>
-          <a href="https://wa.me/256700000000" class="btn btn-outline btn-lg" style="border-color: white; color: white;"><span class="icon-whatsapp"></span> WhatsApp</a>
+          <a href="./contact.html" class="btn btn-primary btn-lg">Get Started</a>
+          <a href="tel:+256700000000" class="btn btn-outline btn-lg" style="border-color: white; color: white;">
+            <span class="icon-phone"></span> Call Now
+          </a>
         </div>
       </div>
     </div>
@@ -246,21 +322,21 @@
         <div>
           <h4 class="footer-section-title">Quick Links</h4>
           <div class="footer-links">
-            <a href="/products.html" class="footer-link">Products</a>
-            <a href="/services.html" class="footer-link">Services</a>
-            <a href="/projects.html" class="footer-link">Projects</a>
-            <a href="/about.html" class="footer-link">About Us</a>
-            <a href="/contact.html" class="footer-link">Contact</a>
+            <a href="./products.html" class="footer-link">Products</a>
+            <a href="./services.html" class="footer-link">Services</a>
+            <a href="./projects.html" class="footer-link">Projects</a>
+            <a href="./about.html" class="footer-link">About Us</a>
+            <a href="./contact.html" class="footer-link">Contact</a>
           </div>
         </div>
         
         <div>
           <h4 class="footer-section-title">Products</h4>
           <div class="footer-links">
-            <a href="/products.html?category=office" class="footer-link">Office Furniture</a>
-            <a href="/products.html?category=home" class="footer-link">Home Furniture</a>
-            <a href="/products.html?category=kitchen" class="footer-link">Kitchen</a>
-            <a href="/products.html?category=metal" class="footer-link">Metal Works</a>
+            <a href="./products.html?category=office" class="footer-link">Office Furniture</a>
+            <a href="./products.html?category=home" class="footer-link">Home Furniture</a>
+            <a href="./products.html?category=kitchen" class="footer-link">Kitchen</a>
+            <a href="./products.html?category=metal" class="footer-link">Metal Works</a>
           </div>
         </div>
         
@@ -279,7 +355,7 @@
       </div>
       
       <div class="footer-bottom">
-        <p>&copy; 2024 NWS Holdings Uganda. All rights reserved. | <a href="/privacy.html" class="footer-link">Privacy Policy</a></p>
+        <p>&copy; 2024 NWS Holdings Uganda. All rights reserved. | <a href="./privacy.html" class="footer-link">Privacy Policy</a></p>
       </div>
     </div>
   </footer>
@@ -288,9 +364,9 @@
   <div class="sticky-cta-bar">
     <a href="tel:+256700000000" class="btn btn-secondary"><span class="icon-phone"></span> Call</a>
     <a href="https://wa.me/256700000000" class="btn btn-primary"><span class="icon-whatsapp"></span> WhatsApp</a>
-    <a href="/contact.html" class="btn btn-outline"><span class="icon-quote"></span> Quote</a>
+    <a href="./contact.html" class="btn btn-outline"><span class="icon-quote"></span> Quote</a>
   </div>
 
-  <script type="module" src="/src/main.js"></script>
+  <script type="module" src="./src/main.js"></script>
 </body>
 </html>

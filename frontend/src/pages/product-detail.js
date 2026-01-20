@@ -9,6 +9,9 @@ import '../css/carousel.css';
 import { initScrollAnimations, initSmoothScroll } from '../utils/animations.js';
 import { Carousel } from '../components/carousel.js';
 
+// Get base URL for assets
+const BASE_URL = import.meta.env.BASE_URL || '/';
+
 // Mock products data (same as products.js)
 const allProducts = [
   {
@@ -18,11 +21,11 @@ const allProducts = [
     categorySlug: "wood-metal",
     price: 2500000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-1.jpg`,
     images: [
-      "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=800&q=80",
-      "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=800&q=80",
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80"
+      `${BASE_URL}assets/images/products/product-1.jpg`,
+      `${BASE_URL}assets/images/products/product-21.jpg`,
+      `${BASE_URL}assets/images/products/product-22.jpg`
     ],
     slug: "modern-walnut-steel-tv-stand",
     description: "Contemporary TV stand combining rich walnut wood with industrial steel frame. Perfect for modern living spaces.",
@@ -45,11 +48,11 @@ const allProducts = [
     categorySlug: "office",
     price: 3800000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-2.jpg`,
     images: [
-      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800&q=80",
-      "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800&q=80",
-      "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800&q=80"
+      `${BASE_URL}assets/images/products/product-2.jpg`,
+      `${BASE_URL}assets/images/products/product-23.jpg`,
+      `${BASE_URL}assets/images/products/product-24.jpg`
     ],
     slug: "executive-mahogany-desk",
     description: "Luxurious executive desk crafted from premium mahogany wood.",
@@ -72,11 +75,11 @@ const allProducts = [
     categorySlug: "home",
     price: 4500000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-3.jpg`,
     images: [
-      "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&q=80",
-      "https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?w=800&q=80",
-      "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&q=80"
+      `${BASE_URL}assets/images/products/product-3.jpg`,
+      `${BASE_URL}assets/images/products/product-25.jpg`,
+      `${BASE_URL}assets/images/products/product-26.jpg`
     ],
     slug: "contemporary-dining-set",
     description: "Modern dining table with 6 chairs, perfect for family gatherings.",
@@ -99,11 +102,11 @@ const allProducts = [
     categorySlug: "kitchen",
     priceMode: "quote",
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-4.jpg`,
     images: [
-      "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&q=80",
-      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&q=80",
-      "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&q=80"
+      `${BASE_URL}assets/images/products/product-4.jpg`,
+      `${BASE_URL}assets/images/products/product-27.jpg`,
+      `${BASE_URL}assets/images/products/product-28.jpg`
     ],
     slug: "custom-kitchen-cabinets",
     description: "Bespoke kitchen cabinetry designed to maximize your space.",
@@ -126,11 +129,11 @@ const allProducts = [
     categorySlug: "wood-metal",
     price: 1800000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-5.jpg`,
     images: [
-      "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=800&q=80",
-      "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=800&q=80",
-      "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=800&q=80"
+      `${BASE_URL}assets/images/products/product-5.jpg`,
+      `${BASE_URL}assets/images/products/product-29.jpg`,
+      `${BASE_URL}assets/images/products/product-30.jpg`
     ],
     slug: "industrial-steel-bookshelf",
     description: "Sturdy bookshelf with steel frame and wooden shelves.",
@@ -157,7 +160,7 @@ const additionalProducts = [
     categorySlug: "office",
     price: 850000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-6.jpg`,
     slug: "ergonomic-office-chair"
   },
   {
@@ -167,7 +170,7 @@ const additionalProducts = [
     categorySlug: "home",
     price: 6500000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-7.jpg`,
     slug: "luxury-leather-sofa-set"
   },
   {
@@ -177,7 +180,7 @@ const additionalProducts = [
     categorySlug: "metal",
     priceMode: "quote",
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-8.jpg`,
     slug: "custom-metal-staircase"
   },
   {
@@ -187,7 +190,7 @@ const additionalProducts = [
     categorySlug: "office",
     price: 5200000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-9.jpg`,
     slug: "conference-table-12-seater"
   }
 ];
@@ -321,7 +324,7 @@ function renderProductDetail(product) {
         
         <!-- CTAs -->
         <div class="product-actions">
-          <a href="/contact.html?product=${product.id}" class="btn btn-primary" style="flex: 1;">
+        <a href="${BASE_URL}contact.html?product=${product.id}" class="btn btn-primary" style="flex: 1;">
             Request Quote
           </a>
           <a href="tel:+256700000000" class="btn btn-outline" style="flex: 1;">
@@ -399,7 +402,7 @@ function renderRelatedProducts(currentProduct) {
           <div class="product-card-category">${product.category}</div>
           <h3 class="card-title">${product.title}</h3>
           ${priceHTML}
-          <a href="/product-detail.html?id=${product.id}" class="btn btn-outline" style="width: 100%;">View Details</a>
+          <a href="${BASE_URL}product-detail.html?id=${product.id}" class="btn btn-outline" style="width: 100%;">View Details</a>
         </div>
       </div>
     `;
@@ -433,7 +436,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <div style="text-align: center; padding: 48px 0;">
         <h2>Product Not Found</h2>
         <p style="margin: 16px 0;">The product you're looking for doesn't exist.</p>
-        <a href="/products.html" class="btn btn-primary">Browse All Products</a>
+        <a href="${BASE_URL}products.html" class="btn btn-primary">Browse All Products</a>
       </div>
     `;
   }

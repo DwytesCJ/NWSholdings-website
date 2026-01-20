@@ -11,6 +11,9 @@ import { icons } from '../icons.js';
 // Import animation utilities
 import { initScrollAnimations, initSmoothScroll } from '../utils/animations.js';
 
+// Get base URL for assets
+const BASE_URL = import.meta.env.BASE_URL || '/';
+
 // Inject icons into the page
 function injectIcons() {
   document.querySelectorAll('[class^="icon-"]').forEach(el => {
@@ -33,7 +36,7 @@ const allProducts = [
     categorySlug: "wood-metal",
     price: 2500000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-1.jpg`,
     slug: "modern-walnut-steel-tv-stand",
     description: "Contemporary TV stand combining rich walnut wood with industrial steel frame."
   },
@@ -44,7 +47,7 @@ const allProducts = [
     categorySlug: "office",
     price: 3800000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-2.jpg`,
     slug: "executive-mahogany-desk",
     description: "Luxurious executive desk crafted from premium mahogany wood."
   },
@@ -55,7 +58,7 @@ const allProducts = [
     categorySlug: "home",
     price: 4500000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-3.jpg`,
     slug: "contemporary-dining-set",
     description: "Modern dining table with 6 chairs, perfect for family gatherings."
   },
@@ -66,7 +69,7 @@ const allProducts = [
     categorySlug: "kitchen",
     priceMode: "quote",
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-4.jpg`,
     slug: "custom-kitchen-cabinets",
     description: "Bespoke kitchen cabinetry designed to maximize your space."
   },
@@ -77,7 +80,7 @@ const allProducts = [
     categorySlug: "wood-metal",
     price: 1800000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-5.jpg`,
     slug: "industrial-steel-bookshelf",
     description: "Sturdy bookshelf with steel frame and wooden shelves."
   },
@@ -88,7 +91,7 @@ const allProducts = [
     categorySlug: "office",
     price: 850000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-6.jpg`,
     slug: "ergonomic-office-chair",
     description: "Premium ergonomic chair for maximum comfort during work."
   },
@@ -99,7 +102,7 @@ const allProducts = [
     categorySlug: "home",
     price: 6500000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-7.jpg`,
     slug: "luxury-leather-sofa-set",
     description: "Premium leather sofa set with 3-seater and 2 armchairs."
   },
@@ -110,7 +113,7 @@ const allProducts = [
     categorySlug: "metal",
     priceMode: "quote",
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-8.jpg`,
     slug: "custom-metal-staircase",
     description: "Elegant metal staircase with modern design and safety features."
   },
@@ -121,7 +124,7 @@ const allProducts = [
     categorySlug: "office",
     price: 5200000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-9.jpg`,
     slug: "conference-table-12-seater",
     description: "Large conference table perfect for boardroom meetings."
   },
@@ -132,7 +135,7 @@ const allProducts = [
     categorySlug: "home",
     price: 5800000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-10.jpg`,
     slug: "modern-bedroom-set",
     description: "Complete bedroom set including bed, wardrobes, and nightstands."
   },
@@ -143,7 +146,7 @@ const allProducts = [
     categorySlug: "kitchen",
     price: 3200000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1556912173-46c336c7fd55?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-11.jpg`,
     slug: "kitchen-island-storage",
     description: "Functional kitchen island with ample storage and workspace."
   },
@@ -154,7 +157,7 @@ const allProducts = [
     categorySlug: "wood-metal",
     price: 950000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1532372576444-dda954194ad0?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-12.jpg`,
     slug: "metal-glass-coffee-table",
     description: "Elegant coffee table with tempered glass top and metal base."
   },
@@ -165,7 +168,7 @@ const allProducts = [
     categorySlug: "office",
     price: 2800000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-13.jpg`,
     slug: "reception-desk",
     description: "Professional reception desk with modern design."
   },
@@ -176,7 +179,7 @@ const allProducts = [
     categorySlug: "home",
     price: 3500000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-14.jpg`,
     slug: "outdoor-patio-set",
     description: "Weather-resistant patio furniture for outdoor living."
   },
@@ -187,7 +190,7 @@ const allProducts = [
     categorySlug: "metal",
     priceMode: "quote",
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-15.jpg`,
     slug: "custom-metal-gates",
     description: "Secure and decorative metal gates for homes and businesses."
   },
@@ -198,7 +201,7 @@ const allProducts = [
     categorySlug: "kitchen",
     price: 4200000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-16.jpg`,
     slug: "modular-kitchen-pantry",
     description: "Organized pantry system with pull-out shelves and drawers."
   },
@@ -209,7 +212,7 @@ const allProducts = [
     categorySlug: "office",
     price: 1200000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-17.jpg`,
     slug: "executive-leather-chair",
     description: "High-back executive chair with genuine leather upholstery."
   },
@@ -220,7 +223,7 @@ const allProducts = [
     categorySlug: "wood-metal",
     price: 2900000,
     availability: "Available Now",
-    image: "https://images.unsplash.com/photo-1617806118233-18e1de247200?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-18.jpg`,
     slug: "industrial-dining-table",
     description: "Rustic dining table with reclaimed wood and metal legs."
   },
@@ -231,7 +234,7 @@ const allProducts = [
     categorySlug: "metal",
     priceMode: "quote",
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-19.jpg`,
     slug: "metal-railings-balustrades",
     description: "Custom metal railings for stairs, balconies, and terraces."
   },
@@ -242,7 +245,7 @@ const allProducts = [
     categorySlug: "home",
     price: 4800000,
     availability: "Made to Order",
-    image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800&q=80",
+    image: `${BASE_URL}assets/images/products/product-20.jpg`,
     slug: "l-shaped-sectional-sofa",
     description: "Spacious L-shaped sofa perfect for large living rooms."
   }
@@ -275,7 +278,7 @@ function renderProductCard(product, index) {
         <h3 class="card-title">${product.title}</h3>
         <p class="card-text">${product.description}</p>
         ${priceHTML}
-        <a href="/product-detail.html?id=${product.id}" class="btn btn-outline" style="width: 100%;">View Details</a>
+        <a href="${BASE_URL}product-detail.html?id=${product.id}" class="btn btn-outline" style="width: 100%;">View Details</a>
       </div>
     </div>
   `;
