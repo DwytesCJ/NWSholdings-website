@@ -19,7 +19,7 @@ const featuredProducts = [
     name: 'Executive Office Desk',
     category: 'Office Furniture',
     price: 'UGX 2,500,000',
-    image: `${BASE_URL}assets/images/products/product-1.jpg`
+    image: `${BASE_URL}assets/images/photoshoot.jpg`
   },
   {
     id: 2,
@@ -51,21 +51,21 @@ const recentProjects = [
     title: 'Corporate Office Fit-out',
     category: 'Commercial',
     location: 'Kampala',
-    image: `${BASE_URL}assets/images/projects/project-01.jpg`
+    image: `${BASE_URL}assets/images/dinning-furniture.jpg`
   },
   {
     id: 2,
     title: 'Luxury Home Interior',
     category: 'Residential',
     location: 'Kololo',
-    image: `${BASE_URL}assets/images/projects/project-02.jpg`
+    image: `${BASE_URL}assets/images/home-library.jpg`
   },
   {
     id: 3,
     title: 'Hotel Lobby Design',
     category: 'Hospitality',
     location: 'Entebbe',
-    image: `${BASE_URL}assets/images/projects/project-03.jpg`
+    image: `${BASE_URL}assets/images/wall.jpg`
   }
 ];
 

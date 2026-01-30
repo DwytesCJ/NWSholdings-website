@@ -1,10 +1,9 @@
 import { defineConfig } from 'vite';
 import { resolve } from 'path';
 
-// Adjust the base to match your repository name for GitHub Project Pages
-// Repository detected: NWSHoldings-website
+// Base URL: Use '/' for Vercel deployment, '/NWSHoldings-website/' for GitHub Pages
 export default defineConfig({
-  base: '/NWSHoldings-website/',
+  base: '/',
   build: {
     rollupOptions: {
       input: {
